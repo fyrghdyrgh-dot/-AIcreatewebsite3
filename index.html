@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI聚合导航 | 极简高效工具大全</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        mainBg: '#0b0b0f',
+                        boxBg: '#16161d',
+                        line: '#272733',
+                        textMain: '#f0f0f0',
+                        theme: '#38bdf8'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body{font-family:"Microsoft Yahei",sans-serif;}
+        .hover-box{transition:0.25s ease;}
+        .hover-box:hover{border-color:#38bdf8;transform:translateY(-4px);}
+    </style>
+</head>
+<body class="bg-mainBg text-textMain">
+
+<!-- 顶部导航 -->
+<div class="w-full border-b border-line">
+    <div class="max-w-6xl mx-auto px-4 py-5 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+            <i class="fa fa-cubes text-theme text-xl"></i>
+            <h2 class="text-lg font-bold">AI聚合导航</h2>
+        </div>
+        <div class="relative w-72">
+            <i class="fa fa-search absolute left-3 top-3 text-gray-500"></i>
+            <input id="keySearch" type="text" placeholder="搜索AI工具..." 
+            class="w-full pl-10 pr-3 py-2 rounded-md bg-boxBg border border-line focus:border-theme focus:outline-none">
+        </div>
+    </div>
+</div>
+
+<!-- 顶部广告位 -->
+<div class="max-w-6xl mx-auto px-4 py-4">
+    <div class="w-full bg-boxBg border border-line rounded-md py-3 text-center text-gray-400 text-sm">
+        <i class="fa fa-bullhorn text-theme mr-1"></i> 顶部广告位 可自行替换
+    </div>
+</div>
+
+<!-- 分类栏 -->
+<div class="max-w-6xl mx-auto px-4 py-2">
+    <div class="flex gap-3 flex-wrap">
+        <button data-type="all" class="typeBtn bg-theme text-white px-4 py-1.5 rounded-md text-sm">全部工具</button>
+        <button data-type="video" class="typeBtn bg-boxBg border border-line px-4 py-1.5 rounded-md text-sm">视频AI</button>
+        <button data-type="image" class="typeBtn bg-boxBg border border-line px-4 py-1.5 rounded-md text-sm">图片AI</button>
+        <button data-type="chat" class="typeBtn bg-boxBg border border-line px-4 py-1.5 rounded-md text-sm">对话AI</button>
+        <button data-type="soft" class="typeBtn bg-boxBg border border-line px-4 py-1.5 rounded-md text-sm">实用工具</button>
+    </div>
+</div>
+
+<!-- 主内容 -->
+<div class="max-w-6xl mx-auto px-4 py-6">
+    <div class="grid grid-cols-1 sm:cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+
+        <!-- 对话AI -->
+        <div class="item hover-box bg-boxBg border border-line rounded-lg p-4" data-type="chat">
+            <div class="flex items-center gap-3 mb-2">
+                <i class="fa fa-comments text-theme text-lg"></i>
+                <h3 class="font-medium">豆包AI</h3>
+            </div>
+            <p class="text-gray-400 text-sm mb-3">全能AI助手，问答、创作、编程</p>
+            <a href="https://www.doubao.com" target="_blank" class="text-theme text-sm">前往使用</a>
+        </div>
+
+        <div class="item hover-box bg-boxBg border border-line rounded-lg p-4" data-type="chat">
+            <div class="flex items-center gap-3 mb-2">
+                <i class="fa fa-comment-o text-theme text-lg"></i>
+                <h3 class="font-medium">通义千问</h3>
+            </div>
+            <p class="text-gray-400 text-sm mb-3">阿里大模型，办公创作全能</p>
+            <a href="https://tongyi.aliyun.com" target="_blank" class="text-theme text-sm">前往使用</a>
+        </div>
+
+        <!-- 图片AI -->
+        <div class="item hover-box bg-boxBg border border-line rounded-lg p-4" data-type="image">
+            <div class="flex items-center gap-3 mb-2">
+                <i class="fa fa-picture-o text-theme text-lg"></i>
+                <h3 class="font-medium">无界AI</h3>
+            </div>
+            <p class="text-gray-400 text-sm mb-3">国产AI绘画，免费生成插画</p>
+            <a href="https://www.wujieai.com" target="_blank" class="text-theme text-sm">前往使用</a>
+        </div>
+
+        <div class="item hover-box bg-boxBg border border-line rounded-lg p-4" data-type="image">
+            <div class="flex items-center gap-3 mb-2">
+                <i class="fa fa-camera text-theme text-lg"></i>
+                <h3 class="font-medium">美图AI</h3>
+            </div>
+            <p class="text-gray-400 text-sm mb-3">AI修图、人像美化、证件照</p>
+            <a href="https://www.meitu.com" target="_blank" class="text-theme text-sm">前往使用</a>
+        </div>
+
+        <!-- 视频AI -->
+        <div class="item hover-box bg-boxBg border border-line rounded-lg p-4" data-type="video">
+            <div class="flex items-center gap-3 mb-2">
+                <i class="fa fa-video-camera text-theme text-lg"></i>
+                <h3 class="font-medium">Runway</h3>
+            </div>
+            <p class="text-gray-400 text-sm mb-3">AI视频生成、视频剪辑特效</p>
+            <a href="https://runwayml.com" target="_blank" class="text-theme text-sm">前往使用</a>
+        </div>
+
+        <!-- 实用工具 -->
+        <div class="item hover-box bg-boxBg border border-line rounded-lg p-4" data-type="soft">
+            <div class="flex items-center gap-3 mb-2">
+                <i class="fa fa-file-pdf-o text-theme text-lg"></i>
+                <h3 class="font-medium">AI PDF解析</h3>
+            </div>
+            <p class="text-gray-400 text-sm mb-3">解析文档、总结资料、问答</p>
+            <a href="#" target="_blank" class="text-theme text-sm">前往使用</a>
+        </div>
+
+    </div>
+
+    <!-- 中间广告位 -->
+    <div class="w-full bg-boxBg border border-line rounded-md py-4 text-center text-gray-400 my-6">
+        <i class="fa fa-ad text-theme mr-1"></i> 中部广告投放位置
+    </div>
+</div>
+
+<!-- 页脚 -->
+<footer class="border-t border-line py-4 text-center text-gray-500 text-sm">
+    © 2025 AI工具导航 | 极简深色风格
+</footer>
+
+<script>
+    // 分类筛选
+    const btnList = document.querySelectorAll('.typeBtn');
+    const itemList = document.querySelectorAll('.item');
+
+    btnList.forEach(btn=>{
+        btn.onclick = function(){
+            let type = this.dataset.type;
+            //按钮样式重置
+            btnList.forEach(b=>{
+                b.className = "typeBtn bg-boxBg border border-line px-4 py-1.5 rounded-md text-sm";
+            })
+            this.className = "typeBtn bg-theme text-white px-4 py-1.5 rounded-md text-sm";
+
+            //内容筛选
+            itemList.forEach(item=>{
+                if(type === 'all' || item.dataset.type === type){
+                    item.style.display = 'block';
+                }else{
+                    item.style.display = 'none';
+                }
+            })
+        }
+    })
+
+    //搜索功能
+    const searchInp = document.getElementById('keySearch');
+    searchInp.oninput = function(){
+        let key = this.value.toLowerCase();
+        itemList.forEach(item=>{
+            let title = item.querySelector('h3').innerText.toLowerCase();
+            if(title.includes(key)){
+                item.style.display = 'block';
+            }else{
+                item.style.display = 'none';
+            }
+        })
+    }
+</script>
+
+</body>
+</html>
